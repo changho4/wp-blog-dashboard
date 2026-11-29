@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-11-28 08:44",
-  "yesterday": "2026-11-27",
+  "updated_at": "2026-11-29 08:26",
+  "yesterday": "2026-11-28",
   "ga4": {
     "yesterday": {
-      "sessions": 12,
-      "users": 12,
-      "pageviews": 15
+      "sessions": 9,
+      "users": 9,
+      "pageviews": 9
     },
     "trend": [
-      {
-        "date": "20261101",
-        "sessions": 19,
-        "users": 18
-      },
       {
         "date": "20261102",
         "sessions": 19,
@@ -142,18 +137,23 @@
         "date": "20261127",
         "sessions": 12,
         "users": 12
+      },
+      {
+        "date": "20261128",
+        "sessions": 9,
+        "users": 9
       }
     ],
     "summary": {
-      "sessions": 412,
-      "users": 403,
-      "bounceRate": 85.4
+      "sessions": 402,
+      "users": 394,
+      "bounceRate": 85.1
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 69
+        "pageviews": 71
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
@@ -163,7 +163,7 @@
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 16
+        "pageviews": 15
       },
       {
         "title": "브롬톤과 버디 비교 - Changho World",
@@ -179,11 +179,11 @@
     "devices": [
       {
         "device": "desktop",
-        "sessions": 316
+        "sessions": 308
       },
       {
         "device": "mobile",
-        "sessions": 93
+        "sessions": 91
       },
       {
         "device": "tablet",
@@ -193,11 +193,11 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 320
+        "sessions": 312
       },
       {
         "channel": "Organic Search",
-        "sessions": 76
+        "sessions": 74
       },
       {
         "channel": "Organic Social",
@@ -226,8 +226,8 @@
     },
     "summary": {
       "clicks": 5,
-      "impressions": 142,
-      "ctr": 3.52,
+      "impressions": 146,
+      "ctr": 3.42,
       "position": 10.0
     },
     "queries": [
@@ -275,11 +275,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-01",
-        "clicks": 0,
-        "impressions": 1
-      },
       {
         "date": "2026-11-02",
         "clicks": 0,
@@ -404,32 +399,30 @@
         "date": "2026-11-26",
         "clicks": 1,
         "impressions": 10
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 5
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.0,
-      "rpm": 1.12,
-      "impressions": 7,
+      "earnings": 0,
+      "rpm": 0,
+      "impressions": 0,
       "clicks": 0,
-      "ctr": 0.0
+      "ctr": 0
     },
     "summary": {
       "earnings": 0.21,
-      "rpm": 0.53,
-      "impressions": 394,
+      "rpm": 0.56,
+      "impressions": 377,
       "clicks": 7
     },
     "trend": [
-      {
-        "date": "2026-11-01",
-        "earnings": 0.0,
-        "rpm": 0.12,
-        "impressions": 17,
-        "clicks": 0
-      },
       {
         "date": "2026-11-02",
         "earnings": 0.0,
