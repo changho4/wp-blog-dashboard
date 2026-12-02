@@ -1,23 +1,13 @@
 {
-  "updated_at": "2026-11-30 09:35",
-  "yesterday": "2026-11-29",
+  "updated_at": "2026-12-02 22:30",
+  "yesterday": "2026-12-01",
   "ga4": {
     "yesterday": {
-      "sessions": 8,
-      "users": 8,
-      "pageviews": 8
+      "sessions": 14,
+      "users": 14,
+      "pageviews": 14
     },
     "trend": [
-      {
-        "date": "20261103",
-        "sessions": 20,
-        "users": 20
-      },
-      {
-        "date": "20261104",
-        "sessions": 15,
-        "users": 15
-      },
       {
         "date": "20261105",
         "sessions": 14,
@@ -142,44 +132,54 @@
         "date": "20261129",
         "sessions": 8,
         "users": 8
+      },
+      {
+        "date": "20261130",
+        "sessions": 9,
+        "users": 8
+      },
+      {
+        "date": "20261201",
+        "sessions": 14,
+        "users": 14
       }
     ],
     "summary": {
-      "sessions": 391,
-      "users": 383,
-      "bounceRate": 85.2
+      "sessions": 379,
+      "users": 370,
+      "bounceRate": 84.7
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 74
+        "pageviews": 83
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 18
-      },
-      {
-        "title": "브롬톤과 버디 비교 - Changho World",
-        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
-        "pageviews": 14
+        "pageviews": 20
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 13
+        "pageviews": 15
+      },
+      {
+        "title": "브롬톤과 버디 비교 - Changho World",
+        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
+        "pageviews": 12
       },
       {
         "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
         "path": "/wp/2026/08/11/레시피-게이샤-레시피센터커피/",
-        "pageviews": 10
+        "pageviews": 8
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 300
+        "sessions": 289
       },
       {
         "device": "mobile",
@@ -187,33 +187,29 @@
       },
       {
         "device": "tablet",
-        "sessions": 2
+        "sessions": 1
       }
     ],
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 303
+        "sessions": 292
       },
       {
         "channel": "Organic Search",
         "sessions": 73
       },
       {
-        "channel": "Organic Social",
+        "channel": "Referral",
         "sessions": 6
       },
       {
-        "channel": "Referral",
-        "sessions": 5
-      },
-      {
         "channel": "AI Assistant",
-        "sessions": 2
+        "sessions": 4
       },
       {
-        "channel": "Unassigned",
-        "sessions": 1
+        "channel": "Organic Social",
+        "sessions": 3
       }
     ]
   },
@@ -226,9 +222,9 @@
     },
     "summary": {
       "clicks": 6,
-      "impressions": 152,
-      "ctr": 3.95,
-      "position": 10.0
+      "impressions": 157,
+      "ctr": 3.82,
+      "position": 10.4
     },
     "queries": [
       {
@@ -274,6 +270,13 @@
         "position": 21
       },
       {
+        "query": "프라하 부다페스트 야간열차 후기",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
         "query": "프라하에서 부다페스트 야간열차",
         "clicks": 0,
         "impressions": 1,
@@ -282,16 +285,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-03",
-        "clicks": 0,
-        "impressions": 1
-      },
-      {
-        "date": "2026-11-04",
-        "clicks": 0,
-        "impressions": 4
-      },
       {
         "date": "2026-11-05",
         "clicks": 0,
@@ -411,39 +404,35 @@
         "date": "2026-11-28",
         "clicks": 1,
         "impressions": 12
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 3
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 7
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0,
-      "rpm": 0,
-      "impressions": 0,
+      "earnings": 0.0,
+      "rpm": 0.51,
+      "impressions": 6,
       "clicks": 0,
-      "ctr": 0
+      "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.21,
-      "rpm": 0.58,
-      "impressions": 362,
-      "clicks": 7
+      "earnings": 0.2,
+      "rpm": 0.55,
+      "impressions": 361,
+      "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-11-03",
-        "earnings": 0.01,
-        "rpm": 0.46,
-        "impressions": 18,
-        "clicks": 0
-      },
-      {
-        "date": "2026-11-04",
-        "earnings": 0.0,
-        "rpm": 0.04,
-        "impressions": 6,
-        "clicks": 2
-      },
       {
         "date": "2026-11-05",
         "earnings": 0.0,
@@ -582,6 +571,20 @@
         "earnings": 0.0,
         "rpm": 1.12,
         "impressions": 7,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-30",
+        "earnings": 0.0,
+        "rpm": 0.58,
+        "impressions": 17,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-01",
+        "earnings": 0.0,
+        "rpm": 0.51,
+        "impressions": 6,
         "clicks": 0
       }
     ]
