@@ -1,23 +1,13 @@
 {
-  "updated_at": "2026-12-02 22:30",
-  "yesterday": "2026-12-01",
+  "updated_at": "2026-12-04 01:51",
+  "yesterday": "2026-12-03",
   "ga4": {
     "yesterday": {
-      "sessions": 14,
-      "users": 14,
-      "pageviews": 14
+      "sessions": 10,
+      "users": 10,
+      "pageviews": 12
     },
     "trend": [
-      {
-        "date": "20261105",
-        "sessions": 14,
-        "users": 14
-      },
-      {
-        "date": "20261106",
-        "sessions": 12,
-        "users": 12
-      },
       {
         "date": "20261107",
         "sessions": 15,
@@ -142,28 +132,38 @@
         "date": "20261201",
         "sessions": 14,
         "users": 14
+      },
+      {
+        "date": "20261202",
+        "sessions": 14,
+        "users": 14
+      },
+      {
+        "date": "20261203",
+        "sessions": 10,
+        "users": 10
       }
     ],
     "summary": {
-      "sessions": 379,
-      "users": 370,
-      "bounceRate": 84.7
+      "sessions": 377,
+      "users": 369,
+      "bounceRate": 83.8
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 83
+        "pageviews": 92
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 20
+        "pageviews": 21
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 15
+        "pageviews": 17
       },
       {
         "title": "브롬톤과 버디 비교 - Changho World",
@@ -173,17 +173,17 @@
       {
         "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
         "path": "/wp/2026/08/11/레시피-게이샤-레시피센터커피/",
-        "pageviews": 8
+        "pageviews": 10
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 289
+        "sessions": 283
       },
       {
         "device": "mobile",
-        "sessions": 88
+        "sessions": 92
       },
       {
         "device": "tablet",
@@ -193,18 +193,18 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 292
+        "sessions": 285
       },
       {
         "channel": "Organic Search",
-        "sessions": 73
-      },
-      {
-        "channel": "Referral",
-        "sessions": 6
+        "sessions": 80
       },
       {
         "channel": "AI Assistant",
+        "sessions": 4
+      },
+      {
+        "channel": "Referral",
         "sessions": 4
       },
       {
@@ -222,8 +222,8 @@
     },
     "summary": {
       "clicks": 6,
-      "impressions": 157,
-      "ctr": 3.82,
+      "impressions": 155,
+      "ctr": 3.87,
       "position": 10.4
     },
     "queries": [
@@ -285,16 +285,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-05",
-        "clicks": 0,
-        "impressions": 0
-      },
-      {
-        "date": "2026-11-06",
-        "clicks": 0,
-        "impressions": 4
-      },
       {
         "date": "2026-11-07",
         "clicks": 0,
@@ -414,32 +404,30 @@
         "date": "2026-11-30",
         "clicks": 0,
         "impressions": 7
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 0,
+        "impressions": 2
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.0,
-      "rpm": 0.51,
-      "impressions": 6,
+      "earnings": 0.01,
+      "rpm": 0.73,
+      "impressions": 21,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.2,
-      "rpm": 0.55,
-      "impressions": 361,
+      "earnings": 0.22,
+      "rpm": 0.56,
+      "impressions": 395,
       "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-11-05",
-        "earnings": 0.0,
-        "rpm": 0.09,
-        "impressions": 3,
-        "clicks": 0
-      },
       {
         "date": "2026-11-07",
         "earnings": 0.0,
@@ -585,6 +573,20 @@
         "earnings": 0.0,
         "rpm": 0.51,
         "impressions": 6,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-02",
+        "earnings": 0.01,
+        "rpm": 0.81,
+        "impressions": 16,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-03",
+        "earnings": 0.01,
+        "rpm": 0.73,
+        "impressions": 21,
         "clicks": 0
       }
     ]
