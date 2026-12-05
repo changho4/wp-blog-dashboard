@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-04 01:51",
-  "yesterday": "2026-12-03",
+  "updated_at": "2026-12-05 08:52",
+  "yesterday": "2026-12-04",
   "ga4": {
     "yesterday": {
-      "sessions": 10,
-      "users": 10,
-      "pageviews": 12
+      "sessions": 7,
+      "users": 7,
+      "pageviews": 9
     },
     "trend": [
-      {
-        "date": "20261107",
-        "sessions": 15,
-        "users": 15
-      },
       {
         "date": "20261108",
         "sessions": 15,
@@ -142,23 +137,28 @@
         "date": "20261203",
         "sessions": 10,
         "users": 10
+      },
+      {
+        "date": "20261204",
+        "sessions": 7,
+        "users": 7
       }
     ],
     "summary": {
-      "sessions": 377,
-      "users": 369,
-      "bounceRate": 83.8
+      "sessions": 369,
+      "users": 361,
+      "bounceRate": 83.5
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 92
+        "pageviews": 94
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 21
+        "pageviews": 24
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
@@ -168,7 +168,7 @@
       {
         "title": "브롬톤과 버디 비교 - Changho World",
         "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
-        "pageviews": 12
+        "pageviews": 11
       },
       {
         "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
@@ -179,11 +179,11 @@
     "devices": [
       {
         "device": "desktop",
-        "sessions": 283
+        "sessions": 276
       },
       {
         "device": "mobile",
-        "sessions": 92
+        "sessions": 91
       },
       {
         "device": "tablet",
@@ -193,7 +193,7 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 285
+        "sessions": 278
       },
       {
         "channel": "Organic Search",
@@ -204,11 +204,11 @@
         "sessions": 4
       },
       {
-        "channel": "Referral",
-        "sessions": 4
+        "channel": "Organic Social",
+        "sessions": 3
       },
       {
-        "channel": "Organic Social",
+        "channel": "Referral",
         "sessions": 3
       }
     ]
@@ -221,10 +221,10 @@
       "position": 0
     },
     "summary": {
-      "clicks": 6,
-      "impressions": 155,
-      "ctr": 3.87,
-      "position": 10.4
+      "clicks": 7,
+      "impressions": 171,
+      "ctr": 4.09,
+      "position": 10.3
     },
     "queries": [
       {
@@ -258,9 +258,9 @@
       {
         "query": "고속성장분석기",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 11,
         "ctr": 0,
-        "position": 21.1
+        "position": 20.4
       },
       {
         "query": "스타 벅스 리스트 레토 추출",
@@ -285,11 +285,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-07",
-        "clicks": 0,
-        "impressions": 4
-      },
       {
         "date": "2026-11-08",
         "clicks": 0,
@@ -409,32 +404,35 @@
         "date": "2026-12-01",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 1,
+        "impressions": 14
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 0,
+        "impressions": 6
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.01,
-      "rpm": 0.73,
-      "impressions": 21,
+      "earnings": 0.02,
+      "rpm": 3.55,
+      "impressions": 25,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.22,
-      "rpm": 0.56,
-      "impressions": 395,
+      "earnings": 0.24,
+      "rpm": 0.6,
+      "impressions": 402,
       "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-11-07",
-        "earnings": 0.0,
-        "rpm": 0.15,
-        "impressions": 18,
-        "clicks": 0
-      },
       {
         "date": "2026-11-08",
         "earnings": 0.01,
@@ -587,6 +585,13 @@
         "earnings": 0.01,
         "rpm": 0.73,
         "impressions": 21,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-04",
+        "earnings": 0.02,
+        "rpm": 3.55,
+        "impressions": 25,
         "clicks": 0
       }
     ]
