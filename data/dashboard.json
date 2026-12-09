@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-08 11:43",
-  "yesterday": "2026-12-07",
+  "updated_at": "2026-12-09 12:27",
+  "yesterday": "2026-12-08",
   "ga4": {
     "yesterday": {
-      "sessions": 6,
-      "users": 6,
-      "pageviews": 7
+      "sessions": 9,
+      "users": 8,
+      "pageviews": 9
     },
     "trend": [
-      {
-        "date": "20261111",
-        "sessions": 34,
-        "users": 34
-      },
       {
         "date": "20261112",
         "sessions": 21,
@@ -142,18 +137,23 @@
         "date": "20261207",
         "sessions": 6,
         "users": 6
+      },
+      {
+        "date": "20261208",
+        "sessions": 9,
+        "users": 8
       }
     ],
     "summary": {
-      "sessions": 359,
-      "users": 352,
-      "bounceRate": 82.5
+      "sessions": 334,
+      "users": 326,
+      "bounceRate": 80.8
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 99
+        "pageviews": 102
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
@@ -163,23 +163,23 @@
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 14
-      },
-      {
-        "title": "브롬톤과 버디 비교 - Changho World",
-        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
-        "pageviews": 11
+        "pageviews": 16
       },
       {
         "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
         "path": "/wp/2026/08/11/레시피-게이샤-레시피센터커피/",
+        "pageviews": 11
+      },
+      {
+        "title": "브롬톤과 버디 비교 - Changho World",
+        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
         "pageviews": 10
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 268
+        "sessions": 243
       },
       {
         "device": "mobile",
@@ -193,11 +193,11 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 265
+        "sessions": 238
       },
       {
         "channel": "Organic Search",
-        "sessions": 84
+        "sessions": 86
       },
       {
         "channel": "AI Assistant",
@@ -222,8 +222,8 @@
     },
     "summary": {
       "clicks": 8,
-      "impressions": 175,
-      "ctr": 4.57,
+      "impressions": 177,
+      "ctr": 4.52,
       "position": 10.8
     },
     "queries": [
@@ -265,9 +265,9 @@
       {
         "query": "고속성장분석기 노란색",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 15.5
+        "position": 13.7
       },
       {
         "query": "스타 벅스 리스트 레토 추출",
@@ -292,11 +292,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-11",
-        "clicks": 0,
-        "impressions": 2
-      },
       {
         "date": "2026-11-12",
         "clicks": 0,
@@ -421,22 +416,27 @@
         "date": "2026-12-06",
         "clicks": 0,
         "impressions": 6
+      },
+      {
+        "date": "2026-12-07",
+        "clicks": 0,
+        "impressions": 4
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.01,
-      "rpm": 1.92,
-      "impressions": 12,
+      "earnings": 0.0,
+      "rpm": 0.74,
+      "impressions": 10,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
       "earnings": 0.26,
-      "rpm": 0.6,
-      "impressions": 431,
+      "rpm": 0.59,
+      "impressions": 441,
       "clicks": 5
     },
     "trend": [
@@ -599,6 +599,13 @@
         "earnings": 0.01,
         "rpm": 1.92,
         "impressions": 12,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-08",
+        "earnings": 0.0,
+        "rpm": 0.74,
+        "impressions": 10,
         "clicks": 0
       }
     ]
