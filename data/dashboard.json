@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-09 12:27",
-  "yesterday": "2026-12-08",
+  "updated_at": "2026-12-10 15:09",
+  "yesterday": "2026-12-09",
   "ga4": {
     "yesterday": {
-      "sessions": 9,
-      "users": 8,
-      "pageviews": 9
+      "sessions": 10,
+      "users": 10,
+      "pageviews": 11
     },
     "trend": [
-      {
-        "date": "20261112",
-        "sessions": 21,
-        "users": 21
-      },
       {
         "date": "20261113",
         "sessions": 30,
@@ -142,18 +137,23 @@
         "date": "20261208",
         "sessions": 9,
         "users": 8
+      },
+      {
+        "date": "20261209",
+        "sessions": 10,
+        "users": 10
       }
     ],
     "summary": {
-      "sessions": 334,
-      "users": 326,
-      "bounceRate": 80.8
+      "sessions": 323,
+      "users": 315,
+      "bounceRate": 79.6
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 102
+        "pageviews": 108
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
@@ -163,12 +163,12 @@
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 16
+        "pageviews": 17
       },
       {
         "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
         "path": "/wp/2026/08/11/레시피-게이샤-레시피센터커피/",
-        "pageviews": 11
+        "pageviews": 10
       },
       {
         "title": "브롬톤과 버디 비교 - Changho World",
@@ -179,7 +179,7 @@
     "devices": [
       {
         "device": "desktop",
-        "sessions": 243
+        "sessions": 232
       },
       {
         "device": "mobile",
@@ -193,23 +193,23 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 238
+        "sessions": 226
       },
       {
         "channel": "Organic Search",
-        "sessions": 86
+        "sessions": 88
       },
       {
         "channel": "AI Assistant",
         "sessions": 4
       },
       {
-        "channel": "Organic Social",
+        "channel": "Referral",
         "sessions": 3
       },
       {
-        "channel": "Referral",
-        "sessions": 3
+        "channel": "Organic Social",
+        "sessions": 2
       }
     ]
   },
@@ -221,9 +221,9 @@
       "position": 0
     },
     "summary": {
-      "clicks": 8,
-      "impressions": 177,
-      "ctr": 4.52,
+      "clicks": 9,
+      "impressions": 176,
+      "ctr": 5.11,
       "position": 10.8
     },
     "queries": [
@@ -292,11 +292,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-12",
-        "clicks": 0,
-        "impressions": 2
-      },
       {
         "date": "2026-11-13",
         "clicks": 0,
@@ -421,32 +416,30 @@
         "date": "2026-12-07",
         "clicks": 0,
         "impressions": 4
+      },
+      {
+        "date": "2026-12-08",
+        "clicks": 1,
+        "impressions": 1
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.0,
-      "rpm": 0.74,
-      "impressions": 10,
+      "earnings": 0,
+      "rpm": 0,
+      "impressions": 0,
       "clicks": 0,
-      "ctr": 0.0
+      "ctr": 0
     },
     "summary": {
-      "earnings": 0.26,
+      "earnings": 0.25,
       "rpm": 0.59,
-      "impressions": 441,
+      "impressions": 426,
       "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-11-12",
-        "earnings": 0.01,
-        "rpm": 0.27,
-        "impressions": 15,
-        "clicks": 0
-      },
       {
         "date": "2026-11-14",
         "earnings": 0.01,
