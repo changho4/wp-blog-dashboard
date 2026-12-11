@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-10 15:09",
-  "yesterday": "2026-12-09",
+  "updated_at": "2026-12-11 16:10",
+  "yesterday": "2026-12-10",
   "ga4": {
     "yesterday": {
-      "sessions": 10,
-      "users": 10,
-      "pageviews": 11
+      "sessions": 8,
+      "users": 8,
+      "pageviews": 8
     },
     "trend": [
-      {
-        "date": "20261113",
-        "sessions": 30,
-        "users": 30
-      },
       {
         "date": "20261114",
         "sessions": 5,
@@ -142,18 +137,23 @@
         "date": "20261209",
         "sessions": 10,
         "users": 10
+      },
+      {
+        "date": "20261210",
+        "sessions": 8,
+        "users": 8
       }
     ],
     "summary": {
-      "sessions": 323,
-      "users": 315,
-      "bounceRate": 79.6
+      "sessions": 301,
+      "users": 293,
+      "bounceRate": 78.1
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 108
+        "pageviews": 111
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
@@ -179,11 +179,11 @@
     "devices": [
       {
         "device": "desktop",
-        "sessions": 232
+        "sessions": 208
       },
       {
         "device": "mobile",
-        "sessions": 89
+        "sessions": 91
       },
       {
         "device": "tablet",
@@ -193,11 +193,11 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 226
+        "sessions": 203
       },
       {
         "channel": "Organic Search",
-        "sessions": 88
+        "sessions": 89
       },
       {
         "channel": "AI Assistant",
@@ -222,8 +222,8 @@
     },
     "summary": {
       "clicks": 9,
-      "impressions": 176,
-      "ctr": 5.11,
+      "impressions": 180,
+      "ctr": 5.0,
       "position": 10.8
     },
     "queries": [
@@ -270,6 +270,13 @@
         "position": 13.7
       },
       {
+        "query": "부다페스트 프라하 야간열차",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
         "query": "스타 벅스 리스트 레토 추출",
         "clicks": 0,
         "impressions": 1,
@@ -292,11 +299,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-13",
-        "clicks": 0,
-        "impressions": 3
-      },
       {
         "date": "2026-11-14",
         "clicks": 0,
@@ -421,22 +423,27 @@
         "date": "2026-12-08",
         "clicks": 1,
         "impressions": 1
+      },
+      {
+        "date": "2026-12-09",
+        "clicks": 0,
+        "impressions": 7
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0,
-      "rpm": 0,
-      "impressions": 0,
+      "earnings": 0.01,
+      "rpm": 1.34,
+      "impressions": 8,
       "clicks": 0,
-      "ctr": 0
+      "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.25,
-      "rpm": 0.59,
-      "impressions": 426,
+      "earnings": 0.26,
+      "rpm": 0.6,
+      "impressions": 434,
       "clicks": 5
     },
     "trend": [
@@ -599,6 +606,13 @@
         "earnings": 0.0,
         "rpm": 0.74,
         "impressions": 10,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-10",
+        "earnings": 0.01,
+        "rpm": 1.34,
+        "impressions": 8,
         "clicks": 0
       }
     ]
