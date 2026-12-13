@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-12 15:27",
-  "yesterday": "2026-12-11",
+  "updated_at": "2026-12-13 14:15",
+  "yesterday": "2026-12-12",
   "ga4": {
     "yesterday": {
-      "sessions": 7,
-      "users": 7,
-      "pageviews": 6
+      "sessions": 9,
+      "users": 9,
+      "pageviews": 10
     },
     "trend": [
-      {
-        "date": "20261115",
-        "sessions": 12,
-        "users": 12
-      },
       {
         "date": "20261116",
         "sessions": 12,
@@ -142,18 +137,23 @@
         "date": "20261211",
         "sessions": 7,
         "users": 7
+      },
+      {
+        "date": "20261212",
+        "sessions": 9,
+        "users": 9
       }
     ],
     "summary": {
-      "sessions": 303,
-      "users": 295,
-      "bounceRate": 77.9
+      "sessions": 300,
+      "users": 292,
+      "bounceRate": 78.7
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 113
+        "pageviews": 116
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
@@ -163,7 +163,7 @@
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 19
+        "pageviews": 18
       },
       {
         "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
@@ -171,19 +171,19 @@
         "pageviews": 10
       },
       {
-        "title": "브롬톤과 버디 비교 - Changho World",
-        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
-        "pageviews": 10
+        "title": "2020년용 코스모스핌 고속성장분석기 - Changho World",
+        "path": "/wp/2019/11/18/2020년용-코스모스핌-고속성장분석기/",
+        "pageviews": 9
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 210
+        "sessions": 212
       },
       {
         "device": "mobile",
-        "sessions": 91
+        "sessions": 86
       },
       {
         "device": "tablet",
@@ -193,11 +193,11 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 204
+        "sessions": 203
       },
       {
         "channel": "Organic Search",
-        "sessions": 90
+        "sessions": 88
       },
       {
         "channel": "AI Assistant",
@@ -225,10 +225,10 @@
       "position": 0
     },
     "summary": {
-      "clicks": 9,
-      "impressions": 184,
-      "ctr": 4.89,
-      "position": 10.9
+      "clicks": 8,
+      "impressions": 180,
+      "ctr": 4.44,
+      "position": 11.0
     },
     "queries": [
       {
@@ -303,11 +303,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-15",
-        "clicks": 1,
-        "impressions": 8
-      },
       {
         "date": "2026-11-16",
         "clicks": 1,
@@ -432,6 +427,11 @@
         "date": "2026-12-10",
         "clicks": 0,
         "impressions": 6
+      },
+      {
+        "date": "2026-12-11",
+        "clicks": 0,
+        "impressions": 4
       }
     ],
     "yesterday_pages": []
@@ -439,25 +439,18 @@
   "adsense": {
     "yesterday": {
       "earnings": 0.0,
-      "rpm": 0.37,
-      "impressions": 14,
+      "rpm": 0.52,
+      "impressions": 5,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
       "earnings": 0.25,
-      "rpm": 0.58,
-      "impressions": 432,
-      "clicks": 3
+      "rpm": 0.61,
+      "impressions": 413,
+      "clicks": 2
     },
     "trend": [
-      {
-        "date": "2026-11-15",
-        "earnings": 0.0,
-        "rpm": 0.46,
-        "impressions": 24,
-        "clicks": 1
-      },
       {
         "date": "2026-11-16",
         "earnings": 0.01,
@@ -617,6 +610,13 @@
         "earnings": 0.0,
         "rpm": 0.37,
         "impressions": 14,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-12",
+        "earnings": 0.0,
+        "rpm": 0.52,
+        "impressions": 5,
         "clicks": 0
       }
     ]
