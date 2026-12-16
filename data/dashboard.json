@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-15 20:06",
-  "yesterday": "2026-12-14",
+  "updated_at": "2026-12-16 12:09",
+  "yesterday": "2026-12-15",
   "ga4": {
     "yesterday": {
-      "sessions": 10,
-      "users": 10,
-      "pageviews": 11
+      "sessions": 9,
+      "users": 9,
+      "pageviews": 9
     },
     "trend": [
-      {
-        "date": "20261118",
-        "sessions": 17,
-        "users": 17
-      },
       {
         "date": "20261119",
         "sessions": 11,
@@ -142,23 +137,28 @@
         "date": "20261214",
         "sessions": 10,
         "users": 10
+      },
+      {
+        "date": "20261215",
+        "sessions": 9,
+        "users": 9
       }
     ],
     "summary": {
-      "sessions": 294,
-      "users": 287,
-      "bounceRate": 79.3
+      "sessions": 286,
+      "users": 279,
+      "bounceRate": 79.0
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 125
+        "pageviews": 129
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 30
+        "pageviews": 31
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
@@ -166,24 +166,24 @@
         "pageviews": 20
       },
       {
-        "title": "2020년용 코스모스핌 고속성장분석기 - Changho World",
-        "path": "/wp/2019/11/18/2020년용-코스모스핌-고속성장분석기/",
-        "pageviews": 9
-      },
-      {
         "title": "브롬톤과 버디 비교 - Changho World",
         "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
         "pageviews": 9
+      },
+      {
+        "title": "2020년용 코스모스핌 고속성장분석기 - Changho World",
+        "path": "/wp/2019/11/18/2020년용-코스모스핌-고속성장분석기/",
+        "pageviews": 8
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 208
+        "sessions": 204
       },
       {
         "device": "mobile",
-        "sessions": 84
+        "sessions": 80
       },
       {
         "device": "tablet",
@@ -193,7 +193,7 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 199
+        "sessions": 191
       },
       {
         "channel": "Organic Search",
@@ -226,9 +226,9 @@
     },
     "summary": {
       "clicks": 7,
-      "impressions": 169,
-      "ctr": 4.14,
-      "position": 11.6
+      "impressions": 175,
+      "ctr": 4.0,
+      "position": 11.5
     },
     "queries": [
       {
@@ -303,11 +303,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-18",
-        "clicks": 0,
-        "impressions": 2
-      },
       {
         "date": "2026-11-19",
         "clicks": 0,
@@ -432,6 +427,11 @@
         "date": "2026-12-13",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 0,
+        "impressions": 8
       }
     ],
     "yesterday_pages": []
@@ -439,25 +439,18 @@
   "adsense": {
     "yesterday": {
       "earnings": 0.0,
-      "rpm": 0.74,
-      "impressions": 6,
+      "rpm": 0.29,
+      "impressions": 12,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.24,
-      "rpm": 0.6,
-      "impressions": 401,
+      "earnings": 0.23,
+      "rpm": 0.58,
+      "impressions": 395,
       "clicks": 2
     },
     "trend": [
-      {
-        "date": "2026-11-18",
-        "earnings": 0.01,
-        "rpm": 1.55,
-        "impressions": 18,
-        "clicks": 0
-      },
       {
         "date": "2026-11-19",
         "earnings": 0.07,
@@ -617,6 +610,13 @@
         "earnings": 0.0,
         "rpm": 0.74,
         "impressions": 6,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-15",
+        "earnings": 0.0,
+        "rpm": 0.29,
+        "impressions": 12,
         "clicks": 0
       }
     ]
