@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-18 06:21",
-  "yesterday": "2026-12-17",
+  "updated_at": "2026-12-19 05:59",
+  "yesterday": "2026-12-18",
   "ga4": {
     "yesterday": {
-      "sessions": 7,
-      "users": 7,
-      "pageviews": 7
+      "sessions": 12,
+      "users": 12,
+      "pageviews": 15
     },
     "trend": [
-      {
-        "date": "20261121",
-        "sessions": 12,
-        "users": 12
-      },
       {
         "date": "20261122",
         "sessions": 6,
@@ -142,23 +137,28 @@
         "date": "20261217",
         "sessions": 7,
         "users": 7
+      },
+      {
+        "date": "20261218",
+        "sessions": 12,
+        "users": 12
       }
     ],
     "summary": {
       "sessions": 277,
       "users": 273,
-      "bounceRate": 79.4
+      "bounceRate": 80.1
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 136
+        "pageviews": 139
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 24
+        "pageviews": 25
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
@@ -193,7 +193,7 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 194
+        "sessions": 192
       },
       {
         "channel": "Organic Search",
@@ -201,14 +201,14 @@
       },
       {
         "channel": "AI Assistant",
-        "sessions": 4
-      },
-      {
-        "channel": "Organic Social",
-        "sessions": 2
+        "sessions": 5
       },
       {
         "channel": "Referral",
+        "sessions": 3
+      },
+      {
+        "channel": "Organic Social",
         "sessions": 2
       },
       {
@@ -225,9 +225,9 @@
       "position": 0
     },
     "summary": {
-      "clicks": 7,
-      "impressions": 156,
-      "ctr": 4.49,
+      "clicks": 6,
+      "impressions": 154,
+      "ctr": 3.9,
       "position": 10.8
     },
     "queries": [
@@ -303,11 +303,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-21",
-        "clicks": 1,
-        "impressions": 4
-      },
       {
         "date": "2026-11-22",
         "clicks": 0,
@@ -432,6 +427,11 @@
         "date": "2026-12-16",
         "clicks": 0,
         "impressions": 1
+      },
+      {
+        "date": "2026-12-17",
+        "clicks": 0,
+        "impressions": 2
       }
     ],
     "yesterday_pages": []
@@ -439,25 +439,18 @@
   "adsense": {
     "yesterday": {
       "earnings": 0.0,
-      "rpm": 0.58,
-      "impressions": 21,
+      "rpm": 0.81,
+      "impressions": 13,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.15,
-      "rpm": 0.4,
-      "impressions": 371,
-      "clicks": 2
+      "earnings": 0.14,
+      "rpm": 0.39,
+      "impressions": 356,
+      "clicks": 1
     },
     "trend": [
-      {
-        "date": "2026-11-21",
-        "earnings": 0.01,
-        "rpm": 1.16,
-        "impressions": 28,
-        "clicks": 1
-      },
       {
         "date": "2026-11-22",
         "earnings": 0.0,
@@ -617,6 +610,13 @@
         "earnings": 0.0,
         "rpm": 0.58,
         "impressions": 21,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-18",
+        "earnings": 0.0,
+        "rpm": 0.81,
+        "impressions": 13,
         "clicks": 0
       }
     ]
