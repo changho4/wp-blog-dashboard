@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-20 05:57",
-  "yesterday": "2026-12-19",
+  "updated_at": "2026-12-21 06:59",
+  "yesterday": "2026-12-20",
   "ga4": {
     "yesterday": {
-      "sessions": 9,
-      "users": 9,
-      "pageviews": 9
+      "sessions": 10,
+      "users": 10,
+      "pageviews": 10
     },
     "trend": [
-      {
-        "date": "20261123",
-        "sessions": 27,
-        "users": 26
-      },
       {
         "date": "20261124",
         "sessions": 12,
@@ -142,48 +137,53 @@
         "date": "20261219",
         "sessions": 9,
         "users": 9
+      },
+      {
+        "date": "20261220",
+        "sessions": 10,
+        "users": 10
       }
     ],
     "summary": {
-      "sessions": 280,
-      "users": 276,
-      "bounceRate": 80.0
+      "sessions": 263,
+      "users": 260,
+      "bounceRate": 80.2
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 143
+        "pageviews": 147
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 25
+        "pageviews": 23
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 20
+        "pageviews": 18
       },
       {
         "title": "2020년용 코스모스핌 고속성장분석기 - Changho World",
         "path": "/wp/2019/11/18/2020년용-코스모스핌-고속성장분석기/",
-        "pageviews": 8
+        "pageviews": 7
       },
       {
         "title": "브롬톤과 버디 비교 - Changho World",
         "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
-        "pageviews": 8
+        "pageviews": 7
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 213
+        "sessions": 201
       },
       {
         "device": "mobile",
-        "sessions": 65
+        "sessions": 60
       },
       {
         "device": "tablet",
@@ -193,11 +193,11 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 196
+        "sessions": 184
       },
       {
         "channel": "Organic Search",
-        "sessions": 74
+        "sessions": 69
       },
       {
         "channel": "AI Assistant",
@@ -225,25 +225,18 @@
       "position": 0
     },
     "summary": {
-      "clicks": 6,
+      "clicks": 5,
       "impressions": 147,
-      "ctr": 4.08,
-      "position": 10.6
+      "ctr": 3.4,
+      "position": 10.5
     },
     "queries": [
       {
-        "query": "고속 성장",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 31
-      },
-      {
         "query": "고속성장분석기",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 5,
         "ctr": 0,
-        "position": 13.6
+        "position": 14
       },
       {
         "query": "고속성장분석기 노란색",
@@ -274,6 +267,13 @@
         "position": 21
       },
       {
+        "query": "파파안달부루스 고속성장분석기",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
         "query": "프라하 부다페스트 야간열차 후기",
         "clicks": 0,
         "impressions": 1,
@@ -289,11 +289,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-23",
-        "clicks": 1,
-        "impressions": 10
-      },
       {
         "date": "2026-11-24",
         "clicks": 0,
@@ -418,6 +413,11 @@
         "date": "2026-12-18",
         "clicks": 0,
         "impressions": 1
+      },
+      {
+        "date": "2026-12-19",
+        "clicks": 0,
+        "impressions": 10
       }
     ],
     "yesterday_pages": []
@@ -425,25 +425,18 @@
   "adsense": {
     "yesterday": {
       "earnings": 0.01,
-      "rpm": 1.56,
-      "impressions": 14,
-      "clicks": 1,
-      "ctr": 20.0
+      "rpm": 0.84,
+      "impressions": 19,
+      "clicks": 2,
+      "ctr": 33.33
     },
     "summary": {
       "earnings": 0.15,
       "rpm": 0.42,
-      "impressions": 359,
-      "clicks": 2
+      "impressions": 358,
+      "clicks": 4
     },
     "trend": [
-      {
-        "date": "2026-11-23",
-        "earnings": 0.01,
-        "rpm": 0.81,
-        "impressions": 20,
-        "clicks": 0
-      },
       {
         "date": "2026-11-24",
         "earnings": 0.0,
@@ -604,6 +597,13 @@
         "rpm": 1.56,
         "impressions": 14,
         "clicks": 1
+      },
+      {
+        "date": "2026-12-20",
+        "earnings": 0.01,
+        "rpm": 0.84,
+        "impressions": 19,
+        "clicks": 2
       }
     ]
   }
