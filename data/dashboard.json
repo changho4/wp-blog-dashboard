@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-22 07:23",
-  "yesterday": "2026-12-21",
+  "updated_at": "2026-12-23 06:57",
+  "yesterday": "2026-12-22",
   "ga4": {
     "yesterday": {
-      "sessions": 12,
-      "users": 12,
-      "pageviews": 14
+      "sessions": 5,
+      "users": 5,
+      "pageviews": 10
     },
     "trend": [
-      {
-        "date": "20261125",
-        "sessions": 13,
-        "users": 13
-      },
       {
         "date": "20261126",
         "sessions": 11,
@@ -142,12 +137,17 @@
         "date": "20261221",
         "sessions": 12,
         "users": 12
+      },
+      {
+        "date": "20261222",
+        "sessions": 5,
+        "users": 5
       }
     ],
     "summary": {
-      "sessions": 263,
-      "users": 261,
-      "bounceRate": 78.7
+      "sessions": 255,
+      "users": 253,
+      "bounceRate": 78.0
     },
     "pages": [
       {
@@ -158,7 +158,7 @@
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 24
+        "pageviews": 22
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
@@ -179,36 +179,36 @@
     "devices": [
       {
         "device": "desktop",
-        "sessions": 197
+        "sessions": 194
       },
       {
         "device": "mobile",
-        "sessions": 64
+        "sessions": 60
       },
       {
         "device": "tablet",
-        "sessions": 2
+        "sessions": 1
       }
     ],
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 179
+        "sessions": 177
       },
       {
         "channel": "Organic Search",
-        "sessions": 74
+        "sessions": 69
       },
       {
         "channel": "AI Assistant",
         "sessions": 4
       },
       {
-        "channel": "Referral",
-        "sessions": 3
+        "channel": "Organic Social",
+        "sessions": 2
       },
       {
-        "channel": "Organic Social",
+        "channel": "Referral",
         "sessions": 2
       },
       {
@@ -226,17 +226,17 @@
     },
     "summary": {
       "clicks": 5,
-      "impressions": 146,
-      "ctr": 3.42,
+      "impressions": 143,
+      "ctr": 3.5,
       "position": 10.4
     },
     "queries": [
       {
         "query": "고속성장분석기",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 14
+        "position": 12.5
       },
       {
         "query": "고속성장분석기 노란색",
@@ -289,11 +289,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-11-25",
-        "clicks": 0,
-        "impressions": 10
-      },
       {
         "date": "2026-11-26",
         "clicks": 1,
@@ -418,6 +413,11 @@
         "date": "2026-12-20",
         "clicks": 0,
         "impressions": 6
+      },
+      {
+        "date": "2026-12-21",
+        "clicks": 0,
+        "impressions": 7
       }
     ],
     "yesterday_pages": []
@@ -425,25 +425,18 @@
   "adsense": {
     "yesterday": {
       "earnings": 0.0,
-      "rpm": 0.07,
-      "impressions": 8,
-      "clicks": 1,
-      "ctr": 8.33
+      "rpm": 0.01,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.15,
-      "rpm": 0.42,
-      "impressions": 359,
+      "earnings": 0.14,
+      "rpm": 0.41,
+      "impressions": 343,
       "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-11-25",
-        "earnings": 0.01,
-        "rpm": 0.86,
-        "impressions": 17,
-        "clicks": 0
-      },
       {
         "date": "2026-11-26",
         "earnings": 0.03,
@@ -604,6 +597,13 @@
         "rpm": 0.07,
         "impressions": 8,
         "clicks": 1
+      },
+      {
+        "date": "2026-12-22",
+        "earnings": 0.0,
+        "rpm": 0.01,
+        "impressions": 1,
+        "clicks": 0
       }
     ]
   }
