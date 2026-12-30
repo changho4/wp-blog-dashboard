@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-29 07:57",
-  "yesterday": "2026-12-28",
+  "updated_at": "2026-12-30 07:43",
+  "yesterday": "2026-12-29",
   "ga4": {
     "yesterday": {
-      "sessions": 17,
-      "users": 17,
-      "pageviews": 18
+      "sessions": 14,
+      "users": 14,
+      "pageviews": 14
     },
     "trend": [
-      {
-        "date": "20261202",
-        "sessions": 14,
-        "users": 14
-      },
       {
         "date": "20261203",
         "sessions": 10,
@@ -142,23 +137,28 @@
         "date": "20261228",
         "sessions": 17,
         "users": 17
+      },
+      {
+        "date": "20261229",
+        "sessions": 14,
+        "users": 14
       }
     ],
     "summary": {
       "sessions": 266,
       "users": 265,
-      "bounceRate": 82.7
+      "bounceRate": 82.3
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 147
+        "pageviews": 148
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 23
+        "pageviews": 24
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
@@ -166,24 +166,24 @@
         "pageviews": 19
       },
       {
-        "title": "[레시피] 게이샤 레시피(센터커피) - Changho World",
-        "path": "/wp/2026/08/11/레시피-게이샤-레시피센터커피/",
-        "pageviews": 6
-      },
-      {
         "title": "6단 브롬톤 기어비 – 로드바이크와 비교 - Changho World",
         "path": "/wp/2021/09/28/6단-브롬톤-기어비-로드바이크와-비교/",
+        "pageviews": 5
+      },
+      {
+        "title": "[원두] 페루 세로 네그로 게이샤 워시드(Lazy Moment Coffee Stand) - Changho World",
+        "path": "/wp/2026/08/14/원두-페루-세로-네그로-게이샤-워시드lazy-moment-coffee-stand/",
         "pageviews": 5
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 207
+        "sessions": 206
       },
       {
         "device": "mobile",
-        "sessions": 57
+        "sessions": 58
       },
       {
         "device": "tablet",
@@ -197,11 +197,11 @@
       },
       {
         "channel": "Organic Search",
-        "sessions": 65
+        "sessions": 64
       },
       {
         "channel": "AI Assistant",
-        "sessions": 2
+        "sessions": 3
       },
       {
         "channel": "Organic Social",
@@ -225,10 +225,10 @@
       "position": 0
     },
     "summary": {
-      "clicks": 4,
-      "impressions": 128,
-      "ctr": 3.12,
-      "position": 10.8
+      "clicks": 3,
+      "impressions": 118,
+      "ctr": 2.54,
+      "position": 10.5
     },
     "queries": [
       {
@@ -275,11 +275,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-12-02",
-        "clicks": 1,
-        "impressions": 14
-      },
       {
         "date": "2026-12-03",
         "clicks": 0,
@@ -404,15 +399,20 @@
         "date": "2026-12-27",
         "clicks": 0,
         "impressions": 0
+      },
+      {
+        "date": "2026-12-28",
+        "clicks": 0,
+        "impressions": 4
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.0,
-      "rpm": 0.8,
-      "impressions": 14,
+      "earnings": 0.01,
+      "rpm": 0.71,
+      "impressions": 16,
       "clicks": 0,
       "ctr": 0.0
     },
@@ -423,13 +423,6 @@
       "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-12-02",
-        "earnings": 0.01,
-        "rpm": 0.81,
-        "impressions": 16,
-        "clicks": 0
-      },
       {
         "date": "2026-12-03",
         "earnings": 0.01,
@@ -603,6 +596,13 @@
         "earnings": 0.0,
         "rpm": 0.8,
         "impressions": 14,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-29",
+        "earnings": 0.01,
+        "rpm": 0.71,
+        "impressions": 16,
         "clicks": 0
       }
     ]
