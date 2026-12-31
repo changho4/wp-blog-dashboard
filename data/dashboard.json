@@ -1,18 +1,13 @@
 {
-  "updated_at": "2026-12-30 07:43",
-  "yesterday": "2026-12-29",
+  "updated_at": "2026-12-31 07:46",
+  "yesterday": "2026-12-30",
   "ga4": {
     "yesterday": {
-      "sessions": 14,
-      "users": 14,
-      "pageviews": 14
+      "sessions": 13,
+      "users": 13,
+      "pageviews": 13
     },
     "trend": [
-      {
-        "date": "20261203",
-        "sessions": 10,
-        "users": 10
-      },
       {
         "date": "20261204",
         "sessions": 7,
@@ -142,23 +137,28 @@
         "date": "20261229",
         "sessions": 14,
         "users": 14
+      },
+      {
+        "date": "20261230",
+        "sessions": 13,
+        "users": 13
       }
     ],
     "summary": {
-      "sessions": 266,
-      "users": 265,
-      "bounceRate": 82.3
+      "sessions": 269,
+      "users": 268,
+      "bounceRate": 82.9
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 148
+        "pageviews": 154
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 24
+        "pageviews": 23
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
@@ -166,24 +166,24 @@
         "pageviews": 19
       },
       {
-        "title": "6단 브롬톤 기어비 – 로드바이크와 비교 - Changho World",
-        "path": "/wp/2021/09/28/6단-브롬톤-기어비-로드바이크와-비교/",
-        "pageviews": 5
+        "title": "브롬톤과 버디 비교 - Changho World",
+        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
+        "pageviews": 6
       },
       {
-        "title": "[원두] 페루 세로 네그로 게이샤 워시드(Lazy Moment Coffee Stand) - Changho World",
-        "path": "/wp/2026/08/14/원두-페루-세로-네그로-게이샤-워시드lazy-moment-coffee-stand/",
+        "title": "6단 브롬톤 기어비 – 로드바이크와 비교 - Changho World",
+        "path": "/wp/2021/09/28/6단-브롬톤-기어비-로드바이크와-비교/",
         "pageviews": 5
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 206
+        "sessions": 211
       },
       {
         "device": "mobile",
-        "sessions": 58
+        "sessions": 56
       },
       {
         "device": "tablet",
@@ -193,22 +193,22 @@
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 196
+        "sessions": 200
       },
       {
         "channel": "Organic Search",
-        "sessions": 64
+        "sessions": 62
       },
       {
         "channel": "AI Assistant",
         "sessions": 3
       },
       {
-        "channel": "Organic Social",
-        "sessions": 1
+        "channel": "Referral",
+        "sessions": 2
       },
       {
-        "channel": "Referral",
+        "channel": "Organic Social",
         "sessions": 1
       },
       {
@@ -226,9 +226,9 @@
     },
     "summary": {
       "clicks": 3,
-      "impressions": 118,
-      "ctr": 2.54,
-      "position": 10.5
+      "impressions": 116,
+      "ctr": 2.59,
+      "position": 10.8
     },
     "queries": [
       {
@@ -275,11 +275,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-12-03",
-        "clicks": 0,
-        "impressions": 6
-      },
       {
         "date": "2026-12-04",
         "clicks": 1,
@@ -404,32 +399,30 @@
         "date": "2026-12-28",
         "clicks": 0,
         "impressions": 4
+      },
+      {
+        "date": "2026-12-29",
+        "clicks": 0,
+        "impressions": 4
       }
     ],
     "yesterday_pages": []
   },
   "adsense": {
     "yesterday": {
-      "earnings": 0.01,
-      "rpm": 0.71,
-      "impressions": 16,
+      "earnings": 0.0,
+      "rpm": 0.69,
+      "impressions": 5,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.11,
-      "rpm": 0.35,
-      "impressions": 316,
+      "earnings": 0.1,
+      "rpm": 0.33,
+      "impressions": 300,
       "clicks": 5
     },
     "trend": [
-      {
-        "date": "2026-12-03",
-        "earnings": 0.01,
-        "rpm": 0.73,
-        "impressions": 21,
-        "clicks": 0
-      },
       {
         "date": "2026-12-04",
         "earnings": 0.02,
@@ -603,6 +596,13 @@
         "earnings": 0.01,
         "rpm": 0.71,
         "impressions": 16,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-30",
+        "earnings": 0.0,
+        "rpm": 0.69,
+        "impressions": 5,
         "clicks": 0
       }
     ]
