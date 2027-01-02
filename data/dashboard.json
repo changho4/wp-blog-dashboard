@@ -1,18 +1,13 @@
 {
-  "updated_at": "2027-01-01 07:57",
-  "yesterday": "2026-12-31",
+  "updated_at": "2027-01-02 07:36",
+  "yesterday": "2027-01-01",
   "ga4": {
     "yesterday": {
-      "sessions": 33,
-      "users": 33,
-      "pageviews": 33
+      "sessions": 76,
+      "users": 76,
+      "pageviews": 76
     },
     "trend": [
-      {
-        "date": "20261205",
-        "sessions": 13,
-        "users": 13
-      },
       {
         "date": "20261206",
         "sessions": 10,
@@ -142,66 +137,71 @@
         "date": "20261231",
         "sessions": 33,
         "users": 33
+      },
+      {
+        "date": "20270101",
+        "sessions": 76,
+        "users": 76
       }
     ],
     "summary": {
-      "sessions": 295,
-      "users": 294,
-      "bounceRate": 84.7
+      "sessions": 357,
+      "users": 357,
+      "bounceRate": 88.2
     },
     "pages": [
       {
         "title": "Changho World -",
         "path": "/wp/",
-        "pageviews": 157
+        "pageviews": 163
       },
       {
         "title": "2022 고속성장분석기 구하는 법 - Changho World",
         "path": "/wp/2021/09/29/2022-고속성장분석기-구하는-법/",
-        "pageviews": 20
+        "pageviews": 18
       },
       {
         "title": "[원두] 코스타리카 에르바수 비야 사르치 허니(프릳츠) - Changho World",
         "path": "/wp/2026/07/27/원두-코스타리카-에르바수-비야-사르치-허니/",
-        "pageviews": 20
-      },
-      {
-        "title": "브롬톤과 버디 비교 - Changho World",
-        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
-        "pageviews": 7
+        "pageviews": 18
       },
       {
         "title": "[원두] 페루 세로 네그로 게이샤 워시드(Lazy Moment Coffee Stand) - Changho World",
         "path": "/wp/2026/08/14/원두-페루-세로-네그로-게이샤-워시드lazy-moment-coffee-stand/",
+        "pageviews": 6
+      },
+      {
+        "title": "브롬톤과 버디 비교 - Changho World",
+        "path": "/wp/2021/03/09/브롬톤과-버디-비교/",
         "pageviews": 6
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "sessions": 236
+        "sessions": 302
       },
       {
         "device": "mobile",
-        "sessions": 57
+        "sessions": 54
       },
       {
         "device": "tablet",
-        "sessions": 2
+        "sessions": 1
       }
     ],
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 226
+        "sessions": 290
       },
       {
         "channel": "Organic Search",
-        "sessions": 62
+        "sessions": 59
       },
       {
         "channel": "AI Assistant",
-        "sessions": 3
+        "sessions": 4
       },
       {
         "channel": "Referral",
@@ -226,9 +226,9 @@
     },
     "summary": {
       "clicks": 2,
-      "impressions": 112,
-      "ctr": 1.79,
-      "position": 10.3
+      "impressions": 111,
+      "ctr": 1.8,
+      "position": 10.4
     },
     "queries": [
       {
@@ -241,9 +241,9 @@
       {
         "query": "고속성장분석기 노란색",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 21
+        "position": 18
       },
       {
         "query": "뭔차야?",
@@ -275,11 +275,6 @@
       }
     ],
     "trend": [
-      {
-        "date": "2026-12-05",
-        "clicks": 0,
-        "impressions": 4
-      },
       {
         "date": "2026-12-06",
         "clicks": 0,
@@ -404,6 +399,11 @@
         "date": "2026-12-30",
         "clicks": 0,
         "impressions": 4
+      },
+      {
+        "date": "2026-12-31",
+        "clicks": 0,
+        "impressions": 3
       }
     ],
     "yesterday_pages": []
@@ -411,25 +411,18 @@
   "adsense": {
     "yesterday": {
       "earnings": 0.0,
-      "rpm": 0.04,
-      "impressions": 4,
+      "rpm": 0.16,
+      "impressions": 16,
       "clicks": 0,
       "ctr": 0.0
     },
     "summary": {
-      "earnings": 0.08,
-      "rpm": 0.28,
-      "impressions": 282,
-      "clicks": 5
+      "earnings": 0.07,
+      "rpm": 0.24,
+      "impressions": 288,
+      "clicks": 4
     },
     "trend": [
-      {
-        "date": "2026-12-05",
-        "earnings": 0.01,
-        "rpm": 2.72,
-        "impressions": 10,
-        "clicks": 1
-      },
       {
         "date": "2026-12-06",
         "earnings": 0.01,
@@ -603,6 +596,13 @@
         "earnings": 0.0,
         "rpm": 0.04,
         "impressions": 4,
+        "clicks": 0
+      },
+      {
+        "date": "2027-01-01",
+        "earnings": 0.0,
+        "rpm": 0.16,
+        "impressions": 16,
         "clicks": 0
       }
     ]
